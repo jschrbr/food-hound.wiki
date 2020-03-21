@@ -19,7 +19,7 @@ function buildQuery() {
 // Form submit event listener
 $("form").submit(buildQuery);
 ```
-<!-- <img alt="interface" src= https://jschrbr.github.io/food-hound/assets/images/recipe-cards.PNG width= 100%/> -->
+<img alt="interface" src= https://jschrbr.github.io/food-hound/assets/images/recipe-cards.PNG width= 100%/>
 
 
 
