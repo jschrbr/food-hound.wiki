@@ -25,7 +25,7 @@
   </body>
 </html>
 ```
-<img alt="interface" src= assets/images/user-interface.PNG width= 100%/>
+<img alt="interface" src= https://jschrbr.github.io/food-hound/assets/images/user-interface.PNG width= 100%/>
 
 The header of the page includes the site name and also a drop-down box for the user's currency preference controlled by Materialize classes utilised sitewide. Below there is the main body of the page that is broken down into three main elements. Each incorporates id's which are used to link to javascript functionality. These are;
 
