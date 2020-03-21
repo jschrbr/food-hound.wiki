@@ -1,5 +1,6 @@
 # Todo
 
+> - Recipe-coin
 > - Update ingrdient price on currency select
 > - Search recipes by ingredient list
 > - Add serving size and cooking time to cards
