@@ -37,5 +37,7 @@ currencySelect.on("change", function() {
   getExchRate();
 });
 ```
+<img alt="button" src= https://jschrbr.github.io/food-hound/assets/images/currency-converter-dropdowm.PNG width= 100%/>
+
 
 > First we define some constants used throughout the code. Then we define the function then call it immediately. The code initially ensures there is a currency value for the API call. It does so by checking the `localStorage` for a previously selected option, otherwise assigning a default value `"AUD"`. The below jquery function renders the dropdown element, incase a value was retrieved from local storage The URL query string is built with the validated currency, and used in the below code. The exchange rate is then set to an attribute named `"data-exch-rate"` Finally we set up a listener, to monitor for a change in the dropdown selection. The selection is saved to local storage, and the `getExchRate()` function is called. Where the selection is retrieved from local storage.
